@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/defillama-tvl-stablecoins-mcp",
+  "title": "DeFiLlama TVL & Stablecoins MCP",
+  "description": "Live DeFiLlama protocol TVL, chain rankings, stablecoin peg monitoring, and circulating supply intelligence.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/defillama-tvl-stablecoins-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/defillama-tvl-stablecoins-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://defillama-tvl-stablecoins-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
